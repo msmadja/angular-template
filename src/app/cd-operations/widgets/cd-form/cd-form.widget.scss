@@ -1,0 +1,20 @@
+// PrimeNG component customization
+:host ::ng-deep {
+  .p-inputtext,
+  .p-inputnumber-input,
+  .p-dropdown,
+  .p-inputtextarea {
+    &.p-invalid {
+      border-color: var(--red-500);
+    }
+  }
+
+  .p-inputnumber,
+  .p-dropdown {
+    width: 100%;
+
+    .p-inputnumber-input {
+      width: 100%;
+    }
+  }
+}

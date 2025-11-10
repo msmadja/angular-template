@@ -1,0 +1,148 @@
+<form [formGroup]="cdForm" (ngSubmit)="onSubmit()" class="w-full">
+  <div class="grid gap-4 mb-4">
+    <!-- Title Field -->
+    <div class="col-12 md:col-6 flex flex-column gap-1">
+      <label for="title" class="font-semibold text-sm">{{ 'cd.title' | translate }} *</label>
+      <input
+        pInputText
+        id="title"
+        formControlName="title"
+        [class.p-invalid]="isFieldInvalid('title')"
+        placeholder="Enter CD title"
+        class="w-full"
+      />
+      <small class="p-error text-xs" *ngIf="isFieldInvalid('title')">
+        {{ getFieldError('title') }}
+      </small>
+    </div>
+
+    <!-- Artist Field -->
+    <div class="col-12 md:col-6 flex flex-column gap-1">
+      <label for="artist" class="font-semibold text-sm">{{ 'cd.artist' | translate }} *</label>
+      <input
+        pInputText
+        id="artist"
+        formControlName="artist"
+        [class.p-invalid]="isFieldInvalid('artist')"
+        placeholder="Enter artist name"
+        class="w-full"
+      />
+      <small class="p-error text-xs" *ngIf="isFieldInvalid('artist')">
+        {{ getFieldError('artist') }}
+      </small>
+    </div>
+
+    <!-- Year Field -->
+    <div class="col-12 md:col-6 flex flex-column gap-1">
+      <label for="year" class="font-semibold text-sm">{{ 'cd.year' | translate }} *</label>
+      <p-inputNumber
+        inputId="year"
+        formControlName="year"
+        [useGrouping]="false"
+        [min]="1900"
+        [max]="maxYear"
+        [class.p-invalid]="isFieldInvalid('year')"
+        styleClass="w-full"
+      />
+      <small class="p-error text-xs" *ngIf="isFieldInvalid('year')">
+        {{ getFieldError('year') }}
+      </small>
+    </div>
+
+    <!-- Genre Field -->
+    <div class="col-12 md:col-6 flex flex-column gap-1">
+      <label for="genre" class="font-semibold text-sm">{{ 'cd.genre' | translate }} *</label>
+      <p-dropdown
+        inputId="genre"
+        formControlName="genre"
+        [options]="genres"
+        optionLabel="label"
+        optionValue="value"
+        [placeholder]="'Select a genre'"
+        [class.p-invalid]="isFieldInvalid('genre')"
+        styleClass="w-full"
+      />
+      <small class="p-error text-xs" *ngIf="isFieldInvalid('genre')">
+        {{ getFieldError('genre') }}
+      </small>
+    </div>
+
+    <!-- Price Field -->
+    <div class="col-12 md:col-6 flex flex-column gap-1">
+      <label for="price" class="font-semibold text-sm">{{ 'cd.price' | translate }} *</label>
+      <p-inputNumber
+        inputId="price"
+        formControlName="price"
+        mode="currency"
+        currency="USD"
+        locale="en-US"
+        [min]="0"
+        [max]="9999"
+        [class.p-invalid]="isFieldInvalid('price')"
+        styleClass="w-full"
+      />
+      <small class="p-error text-xs" *ngIf="isFieldInvalid('price')">
+        {{ getFieldError('price') }}
+      </small>
+    </div>
+
+    <!-- Cover Image URL Field -->
+    <div class="col-12 flex flex-column gap-1">
+      <label for="coverImage" class="font-semibold text-sm">{{ 'cd.coverImage' | translate }}</label>
+      <input
+        pInputText
+        id="coverImage"
+        formControlName="coverImage"
+        [class.p-invalid]="isFieldInvalid('coverImage')"
+        placeholder="https://example.com/image.jpg"
+        class="w-full"
+      />
+      <small class="p-error text-xs" *ngIf="isFieldInvalid('coverImage')">
+        {{ getFieldError('coverImage') }}
+      </small>
+      <small class="text-color-secondary text-xs">Optional. Leave blank to use a default placeholder image.</small>
+    </div>
+
+    <!-- Description Field -->
+    <div class="col-12 flex flex-column gap-1">
+      <label for="description" class="font-semibold text-sm">{{ 'cd.description' | translate }}</label>
+      <textarea
+        pInputTextarea
+        id="description"
+        formControlName="description"
+        [rows]="4"
+        [autoResize]="true"
+        [class.p-invalid]="isFieldInvalid('description')"
+        placeholder="Enter CD description..."
+        class="w-full"
+      ></textarea>
+      <small class="p-error text-xs" *ngIf="isFieldInvalid('description')">
+        {{ getFieldError('description') }}
+      </small>
+    </div>
+  </div>
+
+  <!-- Form Actions -->
+  <div class="flex justify-content-end gap-2 pt-3 border-top-1 border-300" *ngIf="showActions">
+    <p-button
+      type="button"
+      [label]="cancelButtonLabel || ('common.cancel' | translate)"
+      severity="secondary"
+      [outlined]="true"
+      (onClick)="onCancel()"
+    />
+    <p-button
+      type="button"
+      label="Reset"
+      severity="secondary"
+      [text]="true"
+      icon="pi pi-refresh"
+      (onClick)="onReset()"
+    />
+    <p-button
+      type="submit"
+      [label]="submitButtonLabel"
+      icon="pi pi-check"
+    />
+  </div>
+</form>

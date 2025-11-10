@@ -1,0 +1,50 @@
+{
+  "common": {
+    "save": "שמור",
+    "cancel": "ביטול",
+    "edit": "ערוך",
+    "delete": "מחק",
+    "add": "הוסף",
+    "search": "חיפוש",
+    "loading": "טוען...",
+    "noData": "אין מידע זמין",
+    "confirm": "אישור",
+    "yes": "כן",
+    "no": "לא",
+    "actions": "פעולות",
+    "view": "צפה",
+    "back": "חזור",
+    "showingEntries": "מציג {first} עד {last} מתוך {totalRecords} רשומות"
+  },
+  "header": {
+    "title": "חנות תקליטים",
+    "language": "שפה",
+    "english": "אנגלית",
+    "hebrew": "עברית"
+  },
+  "navigation": {
+    "menu": "תפריט",
+    "home": "בית",
+    "cds": "תקליטורים",
+    "about": "אודות"
+  },
+  "cd": {
+    "title": "תקליטורים",
+    "list": "רשימת תקליטורים",
+    "detail": "פרטי תקליטור",
+    "add": "הוסף תקליטור",
+    "edit": "ערוך תקליטור",
+    "delete": "מחק תקליטור",
+    "artist": "אמן",
+    "album": "אלבום",
+    "year": "שנה",
+    "genre": "ז'אנר",
+    "price": "מחיר",
+    "description": "תיאור",
+    "coverImage": "תמונת עטיפה",
+    "actions": {
+      "edit": "ערוך תקליטור",
+      "delete": "מחק תקליטור"
+    }
+  }
+}

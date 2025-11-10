@@ -1,0 +1,115 @@
+<div class="cd-list-container">
+  <p-card>
+    <ng-template pTemplate="header">
+      <div class="flex justify-content-between align-items-center p-3">
+        <h2 class="m-0">{{ 'cd.list' | translate }}</h2>
+        <p-button
+          [label]="'cd.add' | translate"
+          icon="pi pi-plus"
+          routerLink="/cd/new"
+          [raised]="true">
+        </p-button>
+      </div>
+    </ng-template>
+
+    <p-table
+      [value]="cds"
+      [loading]="loading"
+      [paginator]="true"
+      [rows]="10"
+      [rowsPerPageOptions]="[5, 10, 20]"
+      [showCurrentPageReport]="true"
+      currentPageReportTemplate="{{ 'common.showingEntries' | translate }}"
+      styleClass="p-datatable-striped"
+      [tableStyle]="{'min-width': '50rem'}"
+      [responsive]="true">
+
+      <ng-template pTemplate="header">
+        <tr>
+          <th pSortableColumn="title" style="width: 25%">
+            {{ 'cd.title' | translate }}
+            <p-sortIcon field="title"></p-sortIcon>
+          </th>
+          <th pSortableColumn="artist" style="width: 20%">
+            {{ 'cd.artist' | translate }}
+            <p-sortIcon field="artist"></p-sortIcon>
+          </th>
+          <th pSortableColumn="year" style="width: 10%">
+            {{ 'cd.year' | translate }}
+            <p-sortIcon field="year"></p-sortIcon>
+          </th>
+          <th pSortableColumn="genre" style="width: 15%">
+            {{ 'cd.genre' | translate }}
+            <p-sortIcon field="genre"></p-sortIcon>
+          </th>
+          <th pSortableColumn="price" style="width: 15%">
+            {{ 'cd.price' | translate }}
+            <p-sortIcon field="price"></p-sortIcon>
+          </th>
+          <th style="width: 15%">{{ 'common.actions' | translate }}</th>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="body" let-cd>
+        <tr>
+          <td><strong>{{ cd.title }}</strong></td>
+          <td>{{ cd.artist }}</td>
+          <td>{{ cd.year }}</td>
+          <td>
+            <span class="inline-flex align-items-center gap-2">
+              <i class="pi pi-tag text-sm"></i>
+              {{ cd.genre }}
+            </span>
+          </td>
+          <td>
+            <span class="font-semibold text-primary">{{ cd.price | currency }}</span>
+          </td>
+          <td>
+            <div class="flex gap-2">
+              <p-button
+                icon="pi pi-eye"
+                [text]="true"
+                [rounded]="true"
+                severity="secondary"
+                [routerLink]="['/cd', cd.id]"
+                pTooltip="{{ 'common.view' | translate }}"
+                tooltipPosition="top">
+              </p-button>
+              <p-button
+                icon="pi pi-pencil"
+                [text]="true"
+                [rounded]="true"
+                severity="info"
+                [routerLink]="['/cd', cd.id, 'edit']"
+                pTooltip="{{ 'common.edit' | translate }}"
+                tooltipPosition="top">
+              </p-button>
+              <p-button
+                icon="pi pi-trash"
+                [text]="true"
+                [rounded]="true"
+                severity="danger"
+                (onClick)="deleteCd(cd.id)"
+                pTooltip="{{ 'common.delete' | translate }}"
+                tooltipPosition="top">
+              </p-button>
+            </div>
+          </td>
+        </tr>
+      </ng-template>
+
+      <ng-template pTemplate="emptymessage">
+        <tr>
+          <td colspan="6">
+            <div class="flex align-items-center justify-content-center gap-2 p-5">
+              <i class="pi pi-inbox text-4xl text-400"></i>
+              <div class="text-center">
+                <p class="text-xl font-semibold m-0">{{ 'common.noData' | translate }}</p>
+              </div>
+            </div>
+          </td>
+        </tr>
+      </ng-template>
+    </p-table>
+  </p-card>
+</div>

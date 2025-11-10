@@ -1,0 +1,20 @@
+<aside class="sidebar surface-card h-screen border-right-1 surface-border shadow-2">
+  <div class="p-4 border-bottom-1 surface-border bg-primary">
+    <h3 class="m-0 text-white font-semibold text-xl">{{ 'navigation.menu' | translate }}</h3>
+  </div>
+
+  <nav class="p-3">
+    <ul class="list-none p-0 m-0">
+      <li *ngFor="let item of menuItems" class="mb-1">
+        <a
+          [routerLink]="item.routerLink"
+          routerLinkActive="active-link"
+          class="flex align-items-center p-3 gap-2 border-round cursor-pointer text-color-secondary no-underline transition-all transition-duration-200"
+          [routerLinkActiveOptions]="{exact: item.routerLink && item.routerLink[0] === '/'}">
+          <i [class]="item.icon" class="mr-3 text-xl"></i>
+          <span class="font-medium">{{ item.label | translate }}</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+</aside>

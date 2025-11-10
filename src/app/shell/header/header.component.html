@@ -1,0 +1,28 @@
+<p-toolbar styleClass="mb-4">
+  <ng-template pTemplate="start">
+    <div class="flex align-items-center">
+      <i class="pi pi-wallet mr-2 text-4xl text-primary"></i>
+    </div>
+  </ng-template>
+
+  <ng-template pTemplate="end">
+    <div class="flex align-items-center gap-2">
+      <!-- Language Switcher -->
+      <p-button
+        [label]="languageLabel"
+        icon="pi pi-globe"
+        [text]="true"
+        (onClick)="menu.toggle($event)"
+        #menuButton>
+      </p-button>
+      <p-menu #menu [model]="languageMenuItems" [popup]="true" appendTo="body"></p-menu>
+
+      <!-- User Menu (placeholder for future) -->
+      <p-button
+        icon="pi pi-user"
+        [text]="true"
+        [rounded]="true">
+      </p-button>
+    </div>
+  </ng-template>
+</p-toolbar>

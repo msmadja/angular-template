@@ -1,0 +1,7 @@
+// Shell component styles
+// Layout is handled by PrimeFlex utility classes in the template
+// PrimeFlex automatically handles RTL support when dir="rtl" is set on html element
+
+:host {
+  display: contents;
+}

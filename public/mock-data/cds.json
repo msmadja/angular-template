@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "year": 1982,
+    "genre": "Pop",
+    "price": 15.99,
+    "coverImage": "https://ukstore.thebeatles.com/cdn/shop/files/SharedImage-28050_1a9a60b4-3a0a-496f-8813-1f4f0eb33d27.webp?v=1745446870&width=800",
+    "description": "Thriller is the sixth studio album by Michael Jackson"
+  },
+  {
+    "id": "2",
+    "title": "The Dark Side of the Moon",
+    "artist": "Pink Floyd",
+    "year": 1973,
+    "genre": "Progressive Rock",
+    "price": 18.99,
+    "coverImage": "https://ukstore.thebeatles.com/cdn/shop/files/SharedImage-28050_1a9a60b4-3a0a-496f-8813-1f4f0eb33d27.webp?v=1745446870&width=800",
+    "description": "The eighth studio album by English rock band Pink Floyd"
+  },
+  {
+    "id": "3",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "year": 1980,
+    "genre": "Hard Rock",
+    "price": 14.99,
+    "coverImage": "https://ukstore.thebeatles.com/cdn/shop/files/SharedImage-28050_1a9a60b4-3a0a-496f-8813-1f4f0eb33d27.webp?v=1745446870&width=800",
+    "description": "Seventh studio album by Australian rock band AC/DC"
+  },
+  {
+    "id": "4",
+    "title": "Abbey Road",
+    "artist": "The Beatles",
+    "year": 1969,
+    "genre": "Rock",
+    "price": 19.99,
+    "coverImage": "https://ukstore.thebeatles.com/cdn/shop/files/SharedImage-28050_1a9a60b4-3a0a-496f-8813-1f4f0eb33d27.webp?v=1745446870&width=800",
+    "description": "The eleventh studio album by English rock band the Beatles"
+  },
+  {
+    "id": "5",
+    "title": "Rumours",
+    "artist": "Fleetwood Mac",
+    "year": 1977,
+    "genre": "Soft Rock",
+    "price": 16.99,
+    "coverImage": "https://ukstore.thebeatles.com/cdn/shop/files/SharedImage-28050_1a9a60b4-3a0a-496f-8813-1f4f0eb33d27.webp?v=1745446870&width=800",
+    "description": "The eleventh studio album by British-American rock band Fleetwood Mac"
+  },
+  {
+    "id": "6",
+    "title": "Led Zeppelin IV",
+    "artist": "Led Zeppelin",
+    "year": 1971,
+    "genre": "Hard Rock",
+    "price": 17.99,
+    "coverImage": "https://ukstore.thebeatles.com/cdn/shop/files/SharedImage-28050_1a9a60b4-3a0a-496f-8813-1f4f0eb33d27.webp?v=1745446870&width=800",
+    "description": "The fourth studio album by English rock band Led Zeppelin"
+  },
+  {
+    "id": "7",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "year": 1976,
+    "genre": "Rock",
+    "price": 15.99,
+    "coverImage": "https://ukstore.thebeatles.com/cdn/shop/files/SharedImage-28050_1a9a60b4-3a0a-496f-8813-1f4f0eb33d27.webp?v=1745446870&width=800",
+    "description": "The fifth studio album by American rock band the Eagles"
+  },
+  {
+    "id": "8",
+    "title": "Nevermind",
+    "artist": "Nirvana",
+    "year": 1991,
+    "genre": "Grunge",
+    "price": 13.99,
+    "coverImage": "https://ukstore.thebeatles.com/cdn/shop/files/SharedImage-28050_1a9a60b4-3a0a-496f-8813-1f4f0eb33d27.webp?v=1745446870&width=800",
+    "description": "The second studio album by American rock band Nirvana"
+  }
+]

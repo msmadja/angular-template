@@ -1,0 +1,9 @@
+// Minimal component-specific styles
+.cd-list-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+:host ::ng-deep .p-card-header {
+  padding: 0;
+}

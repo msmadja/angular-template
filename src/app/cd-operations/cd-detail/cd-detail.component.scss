@@ -1,0 +1,15 @@
+// Minimal component-specific styles
+:host ::ng-deep .p-card {
+  .p-card-header {
+    padding: 0;
+  }
+}
+
+.bg-gradient {
+  background: linear-gradient(135deg, var(--surface-100) 0%, var(--surface-200) 100%);
+}
+
+:host ::ng-deep .p-image img {
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}

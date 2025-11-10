@@ -1,0 +1,27 @@
+.sidebar {
+  width: 280px;
+  min-width: 280px;
+  position: sticky;
+  top: 0;
+}
+
+// Navigation link styles
+nav {
+  a {
+    &:hover {
+      background-color: var(--surface-hover) !important;
+      color: var(--primary-color) !important;
+    }
+
+    &.active-link {
+      background-color: var(--primary-color) !important;
+      color: var(--primary-color-text) !important;
+      font-weight: 600;
+
+      i {
+        color: var(--primary-color-text) !important;
+      }
+    }
+  }
+}
+

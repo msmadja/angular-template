@@ -1,0 +1,21 @@
+<div class="flex flex-column min-h-screen surface-ground">
+  <!-- Header -->
+  <app-header *ngIf="showHeader"></app-header>
+
+  <!-- Main content area with sidebar and content -->
+  <div class="flex flex-1 overflow-hidden">
+    <!-- Sidebar - PrimeFlex automatically positions it based on dir attribute -->
+    <app-sidebar
+      *ngIf="showSidebar"
+      [position]="sidebarPosition">
+    </app-sidebar>
+
+    <!-- Main content -->
+    <main class="flex-1 overflow-y-auto surface-ground p-4 md:p-5" [ngClass]="contentClass">
+      <router-outlet></router-outlet>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <app-footer *ngIf="showFooter"></app-footer>
+</div>
